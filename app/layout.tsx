@@ -22,7 +22,6 @@ const caprasimo = Caprasimo({
 export const metadata: Metadata = {
   title: "Matcha Moments - Cozy Cafe Vibes",
   description: "your fave spot for matcha, good vibes, and chill moments",
-  generator: "v0.app",
 }
 
 export default function RootLayout({
